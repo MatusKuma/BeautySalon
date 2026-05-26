@@ -1,24 +1,31 @@
 <!DOCTYPE html>
 <html lang="sk">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luna Beauty Studio | Demo beauty web</title>
-  <meta name="description" content="Demo landing page pre beauty salón so službami, cenníkom, galériou, rezerváciou a kontaktom." />
+
+  <title>Luna Beauty Studio | Beauty salón Bratislava</title>
+  <meta name="description"
+    content="Beauty salón v Bratislave zameraný na kozmetické ošetrenia, úpravu obočia, mihalnice, líčenie a relaxačné procedúry." />
   <meta name="theme-color" content="#c026d3" />
-  <meta property="og:title" content="Luna Beauty Studio | Demo beauty web" />
-  <meta property="og:description" content="Moderný demo web pre beauty salón." />
-  <meta property="og:image" content="assets/og-image.svg" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:title" content="Luna Beauty Studio | Beauty salón Bratislava" />
+  <meta property="og:description"
+    content="Kozmetické ošetrenia, obočie, mihalnice, líčenie a starostlivosť v príjemnom beauty štúdiu." />
+  <meta property="og:image" content="assets/image.jpg" />
+
+  <link rel="icon" href="assets/logo.png" type="image/png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <div id="top"></div>
 
   <header class="site-header">
     <nav class="nav container">
       <a href="#top" class="brand" aria-label="Luna Beauty Studio domov">
-        <img src="assets/logo.svg" alt="Luna Beauty Studio logo" class="brand-logo" />
+        <img src="assets/logo.png" alt="Luna Beauty Studio logo" class="brand-logo" />
       </a>
 
       <button class="nav-toggle" aria-label="Otvoriť menu" aria-expanded="false">
@@ -30,6 +37,31 @@
         <a href="#cennik">Cenník</a>
         <a href="#galeria">Galéria</a>
         <a href="#kontakt">Kontakt</a>
+
+        <div class="nav-socials" aria-label="Sociálne siete">
+          <a href="https://www.instagram.com/lunabeauty" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4A5.8 5.8 0 0 1 16.2 22H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3.2A4.8 4.8 0 1 1 7.2 12 4.8 4.8 0 0 1 12 7.2Zm0 2A2.8 2.8 0 1 0 14.8 12 2.8 2.8 0 0 0 12 9.2Zm5-2.35a1.15 1.15 0 1 1-1.15 1.15A1.15 1.15 0 0 1 17 6.85Z" />
+            </svg>
+          </a>
+
+          <a href="https://www.facebook.com/lunabeauty" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M14 8.2V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v1.9H7.5v3.5h2.8V22H14V11.7h2.8l.4-3.5H14Z" />
+            </svg>
+          </a>
+
+          <a href="https://www.tiktok.com/@lunabeauty" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16.6 2c.4 2.4 1.8 3.9 4.1 4.1v3.4a7.5 7.5 0 0 1-4.1-1.2v6.5c0 4.2-2.6 7.2-6.6 7.2A6.3 6.3 0 0 1 3.6 15.7c0-3.7 2.8-6.4 6.5-6.4.4 0 .8 0 1.2.1v3.6a3.5 3.5 0 0 0-1.2-.2 2.7 2.7 0 0 0-2.8 2.8 2.7 2.7 0 0 0 2.8 2.8c1.7 0 2.8-1 2.8-3V2h3.7Z" />
+            </svg>
+          </a>
+        </div>
+
         <a href="#rezervacia" class="nav-cta">Rezervovať</a>
       </div>
     </nav>
@@ -40,15 +72,20 @@
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">Beauty salón • Bratislava</p>
+
           <h1>Krása, starostlivosť a chvíľa pre vás.</h1>
+
           <p class="hero-text">
-            Moderný beauty salón zameraný na kozmetické ošetrenia, úpravu obočia,
-            líčenie a relaxačné procedúry v príjemnom prostredí.
+            Doprajte si profesionálnu kozmetickú starostlivosť v príjemnom prostredí.
+            V Luna Beauty Studio sa zameriavame na pleť, obočie, mihalnice, líčenie
+            a relaxačné procedúry, ktoré zvýraznia vašu prirodzenú krásu.
           </p>
+
           <div class="hero-actions">
             <a href="#rezervacia" class="btn btn-primary">Rezervovať termín</a>
             <a href="tel:+421900123456" class="btn btn-secondary">Zavolať</a>
           </div>
+
           <div class="hero-points">
             <span>Profesionálna starostlivosť</span>
             <span>Individuálny prístup</span>
@@ -57,18 +94,37 @@
         </div>
 
         <div class="hero-visual reveal delay-1">
-          <img src="assets/hero-beauty.svg" alt="Elegantný beauty salón" class="hero-image" />
-          <div class="floating-card top-card"><strong>4.9 ★</strong><span>spokojné klientky</span></div>
-          <div class="floating-card bottom-card"><strong>Termín online</strong><span>rýchla rezervácia</span></div>
+          <img src="assets/woman.jpg" alt="Elegantný beauty salón" class="hero-image" />
+
+          <div class="floating-card top-card">
+            <strong>4.9 ★</strong>
+            <span>hodnotenie klientok</span>
+          </div>
+
+          <div class="floating-card bottom-card">
+            <strong>Termín online</strong>
+            <span>rýchla rezervácia</span>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="trust-strip">
       <div class="container strip-grid">
-        <div><strong>Príjemné prostredie</strong><span>pokojná atmosféra a osobný prístup</span></div>
-        <div><strong>Kvalitné služby</strong><span>kozmetika, obočie, líčenie a starostlivosť</span></div>
-        <div><strong>Jednoduchá rezervácia</strong><span>termín online alebo telefonicky</span></div>
+        <div>
+          <strong>Príjemné prostredie</strong>
+          <span>pokojná atmosféra a osobný prístup</span>
+        </div>
+
+        <div>
+          <strong>Kvalitné služby</strong>
+          <span>kozmetika, obočie, mihalnice a líčenie</span>
+        </div>
+
+        <div>
+          <strong>Jednoduchá rezervácia</strong>
+          <span>termín si dohodnete online alebo telefonicky</span>
+        </div>
       </div>
     </section>
 
@@ -76,30 +132,60 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Služby</p>
-          <h2>Vyberte si ošetrenie podľa toho, čo práve potrebujete.</h2>
-          <p>Ukážka typických služieb, ktoré môže beauty salón prezentovať na jednoduchej stránke.</p>
+
+          <h2>Vyberte si starostlivosť podľa toho, čo vaša pleť a vzhľad potrebujú.</h2>
+
+          <p>
+            Ponúkame kozmetické ošetrenia, úpravu obočia a mihalníc, profesionálne líčenie
+            aj relaxačné procedúry. Pri každej službe dbáme na prirodzený výsledok,
+            pohodlie a individuálny prístup.
+          </p>
         </div>
 
         <div class="service-grid">
           <article class="service-card reveal">
-            <div class="service-icon">✦</div>
+            <div class="service-image-wrap">
+              <img src="assets/sluzba-plet.jpg" alt="Kozmetické ošetrenie pleti" class="service-image" />
+            </div>
+
             <h3>Kozmetické ošetrenie</h3>
-            <p>Čistenie pleti, hydratácia a starostlivosť podľa typu pokožky.</p>
+            <p>
+              Čistenie pleti, hydratácia a starostlivosť prispôsobená typu pokožky
+              a aktuálnemu stavu pleti.
+            </p>
           </article>
+
           <article class="service-card reveal delay-1">
-            <div class="service-icon">⌁</div>
+            <div class="service-image-wrap">
+              <img src="assets/sluzba-obocie.jpg" alt="Úprava obočia a mihalníc" class="service-image" />
+            </div>
+
             <h3>Obočie a mihalnice</h3>
-            <p>Úprava, farbenie a laminácia pre prirodzený a upravený vzhľad.</p>
+            <p>
+              Úprava tvaru, farbenie, laminácia a zvýraznenie pohľadu s prirodzeným výsledkom.
+            </p>
           </article>
+
           <article class="service-card reveal delay-2">
-            <div class="service-icon">◦</div>
+            <div class="service-image-wrap">
+              <img src="assets/sluzba-licenie.jpg" alt="Profesionálne líčenie" class="service-image" />
+            </div>
+
             <h3>Profesionálne líčenie</h3>
-            <p>Denné, večerné alebo príležitostné líčenie na mieru.</p>
+            <p>
+              Denné, večerné alebo príležitostné líčenie na oslavy, fotenie, plesy či svadby.
+            </p>
           </article>
+
           <article class="service-card reveal delay-3">
-            <div class="service-icon">☾</div>
+            <div class="service-image-wrap">
+              <img src="assets/sluzba-relax.jpg" alt="Relax procedúry" class="service-image" />
+            </div>
+
             <h3>Relax procedúry</h3>
-            <p>Oddychové ošetrenia a jemná starostlivosť pre telo aj myseľ.</p>
+            <p>
+              Jemné oddychové ošetrenia, ktoré spájajú starostlivosť o vzhľad s chvíľou relaxu.
+            </p>
           </article>
         </div>
       </div>
@@ -109,14 +195,36 @@
       <div class="container two-col">
         <div class="reveal">
           <p class="eyebrow">Prečo prísť k nám</p>
+
           <h2>Detail, pohodlie a výsledok, ktorý pôsobí prirodzene.</h2>
-          <p>Každá klientka má iné potreby. Preto sa snažíme odporučiť vhodné ošetrenie a vytvoriť príjemnú skúsenosť od rezervácie až po odchod zo salónu.</p>
+
+          <p>
+            Každá klientka má iné potreby. Preto si pred ošetrením prejdeme vaše predstavy,
+            odporučíme vhodný postup a postaráme sa o to, aby ste sa u nás cítili príjemne
+            od príchodu až po odchod.
+          </p>
         </div>
+
         <div class="benefits reveal delay-1">
-          <div><h3>Osobná konzultácia</h3><p>Pred ošetrením si krátko prejdeme, čo chcete dosiahnuť.</p></div>
-          <div><h3>Moderné prostredie</h3><p>Čistý a elegantný priestor, kde sa môžete na chvíľu zastaviť.</p></div>
-          <div><h3>Jasné ceny</h3><p>Orientačný cenník je dostupný priamo na stránke.</p></div>
-          <div><h3>Rýchly kontakt</h3><p>Zákazník hneď nájde telefón, mapu a možnosť rezervácie.</p></div>
+          <div>
+            <h3>Osobná konzultácia</h3>
+            <p>Pred ošetrením si krátko prejdeme, čo chcete dosiahnuť a čo je pre vás vhodné.</p>
+          </div>
+
+          <div>
+            <h3>Moderné prostredie</h3>
+            <p>Čistý a elegantný priestor, kde si môžete oddýchnuť a venovať čas sebe.</p>
+          </div>
+
+          <div>
+            <h3>Jasné ceny</h3>
+            <p>Orientačný cenník nájdete priamo na stránke, aby ste vedeli, s čím počítať.</p>
+          </div>
+
+          <div>
+            <h3>Rýchly kontakt</h3>
+            <p>Termín si môžete dohodnúť telefonicky, emailom alebo cez kontaktný formulár.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -125,13 +233,34 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Cenník</p>
+
           <h2>Orientačné ceny služieb.</h2>
-          <p>Presná cena sa môže líšiť podľa rozsahu ošetrenia a individuálnej potreby klientky.</p>
+
+          <p>
+            Presná cena závisí od rozsahu ošetrenia a individuálnych potrieb klientky.
+            Radi vám odporučíme vhodnú službu aj pri rezervácii.
+          </p>
         </div>
+
         <div class="pricing-grid">
-          <article class="price-card reveal"><h3>Základné ošetrenie pleti</h3><p class="price">od 39 €</p><p>Čistenie, hydratácia a odporúčanie domácej starostlivosti.</p></article>
-          <article class="price-card featured reveal delay-1"><div class="badge">Obľúbené</div><h3>Laminácia obočia</h3><p class="price">od 29 €</p><p>Úprava tvaru, fixácia a prirodzený efekt upraveného obočia.</p></article>
-          <article class="price-card reveal delay-2"><h3>Večerné líčenie</h3><p class="price">od 45 €</p><p>Líčenie na oslavy, fotenie, plesy alebo špeciálne príležitosti.</p></article>
+          <article class="price-card reveal">
+            <h3>Základné ošetrenie pleti</h3>
+            <p class="price">od 39 €</p>
+            <p>Čistenie, hydratácia a odporúčanie domácej starostlivosti.</p>
+          </article>
+
+          <article class="price-card featured reveal delay-1">
+            <div class="badge">Obľúbené</div>
+            <h3>Laminácia obočia</h3>
+            <p class="price">od 29 €</p>
+            <p>Úprava tvaru, fixácia a prirodzený efekt upraveného obočia.</p>
+          </article>
+
+          <article class="price-card reveal delay-2">
+            <h3>Večerné líčenie</h3>
+            <p class="price">od 45 €</p>
+            <p>Líčenie na oslavy, fotenie, plesy alebo špeciálne príležitosti.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -140,13 +269,19 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Galéria</p>
-          <h2>Ukážka vizuálneho štýlu pre beauty salón.</h2>
-          <p>Pri reálnom klientovi by sa sem doplnili vlastné fotografie salónu, práce a interiéru.</p>
+
+          <h2>Nahliadnite do atmosféry nášho beauty štúdia.</h2>
+
+          <p>
+            Príjemné prostredie, jemné detaily a profesionálna starostlivosť vytvárajú miesto,
+            kde si môžete dopriať chvíľu pre seba.
+          </p>
         </div>
+
         <div class="gallery-grid">
-          <img src="assets/gallery-1.svg" alt="Beauty salón interiér" class="reveal" />
-          <img src="assets/gallery-2.svg" alt="Kozmetické ošetrenie" class="reveal delay-1" />
-          <img src="assets/gallery-3.svg" alt="Detail beauty služby" class="reveal delay-2" />
+          <img src="assets/salon.jpg" alt="Beauty salón interiér" class="reveal" />
+          <img src="assets/kozmetika.jpg" alt="Kozmetické ošetrenie" class="reveal delay-1" />
+          <img src="assets/starostlivost.jpg" alt="Detail beauty služby" class="reveal delay-2" />
         </div>
       </div>
     </section>
@@ -155,12 +290,23 @@
       <div class="container booking-grid">
         <div class="reveal">
           <p class="eyebrow">Rezervácia</p>
+
           <h2>Dohodnite si termín jednoducho.</h2>
-          <p>V reálnom webe by tlačidlo mohlo viesť na Bookio, Calendly, Reservio alebo iný rezervačný systém.</p>
+
+          <p>
+            Napíšte nám, o akú službu máte záujem a aký termín by vám vyhovoval.
+            Ozveme sa vám s potvrdením alebo návrhom najbližšieho voľného termínu.
+          </p>
         </div>
+
         <div class="booking-card reveal delay-1">
           <h3>Chcem si rezervovať termín</h3>
-          <p>Vyberte si službu a napíšte preferovaný deň alebo čas. Ozveme sa vám s potvrdením.</p>
+
+          <p>
+            Vyberte si službu a napíšte nám preferovaný deň alebo čas.
+            Termín vám potvrdíme čo najskôr.
+          </p>
+
           <a href="#kontakt" class="btn btn-light">Prejsť na kontakt</a>
           <a href="tel:+421900123456" class="btn btn-ghost">Zavolať</a>
         </div>
@@ -171,26 +317,59 @@
       <div class="container contact-grid">
         <div class="reveal">
           <p class="eyebrow">Kontakt</p>
+
           <h2>Napíšte nám alebo si dohodnite termín.</h2>
-          <p>Toto je demo kontaktná sekcia. Pri reálnom klientovi by tu bol jeho email, telefón, adresa, mapa a funkčný formulár.</p>
+
+          <p>
+            Máte otázku k službám alebo si chcete rezervovať termín?
+            Kontaktujte nás telefonicky, emailom alebo cez formulár.
+          </p>
 
           <div class="contact-box">
-            <p><strong>Email:</strong> <a href="mailto:info@lunabeauty.sk?subject=Rezervácia%20termínu">info@lunabeauty.sk</a></p>
-            <p><strong>Telefón:</strong> <a href="tel:+421900123456">+421 900 123 456</a></p>
-            <p><strong>Adresa:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Bratislava%2C%20Slovensko" target="_blank" rel="noopener noreferrer">Bratislava, Slovensko</a></p>
-            <p><strong>Otváracie hodiny:</strong> Po–Pi 9:00–18:00</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:info@lunabeauty.sk?subject=Rezervácia%20termínu">
+                info@lunabeauty.sk
+              </a>
+            </p>
+
+            <p>
+              <strong>Telefón:</strong>
+              <a href="tel:+421900123456">+421 900 123 456</a>
+            </p>
+
+            <p>
+              <strong>Adresa:</strong>
+              <a href="https://www.google.com/maps/search/?api=1&query=Bratislava%2C%20Slovensko" target="_blank"
+                rel="noopener noreferrer">
+                Bratislava, Slovensko
+              </a>
+            </p>
+
+            <p>
+              <strong>Otváracie hodiny:</strong> Po–Pi 9:00–18:00
+            </p>
           </div>
         </div>
 
         <form class="contact-form reveal delay-1" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="TVOJ_WEB3FORMS_ACCESS_KEY" />
           <input type="hidden" name="subject" value="Luna Beauty Studio – nový dopyt z webu" />
-          <input type="hidden" name="from_name" value="Luna Beauty Studio demo" />
+          <input type="hidden" name="from_name" value="Luna Beauty Studio" />
           <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
 
-          <label>Meno<input type="text" name="name" placeholder="Vaše meno" required /></label>
-          <label>Email<input type="email" name="email" placeholder="vas@email.sk" required /></label>
-          <label>Služba
+          <label>
+            Meno
+            <input type="text" name="name" placeholder="Vaše meno" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="vas@email.sk" required />
+          </label>
+
+          <label>
+            Služba
             <select name="service" required>
               <option value="">Vyberte službu</option>
               <option>Kozmetické ošetrenie</option>
@@ -200,9 +379,18 @@
               <option>Nie som si istá</option>
             </select>
           </label>
-          <label>Správa<textarea name="message" rows="5" placeholder="Napíšte, o aký termín alebo službu máte záujem..." required></textarea></label>
+
+          <label>
+            Správa
+            <textarea name="message" rows="5" placeholder="Napíšte, o aký termín alebo službu máte záujem..."
+              required></textarea>
+          </label>
+
           <button type="submit" class="btn btn-primary full">Odoslať dopyt</button>
-          <p class="form-note">Demo formulár je pripravený pre Web3Forms. Na reálne odosielanie treba doplniť access key.</p>
+
+          <p class="form-note">
+            Po odoslaní formulára sa vám ozveme čo najskôr.
+          </p>
         </form>
       </div>
     </section>
@@ -210,11 +398,12 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> Luna Beauty Studio. Demo web.</p>
+      <p>© <span id="year"></span> Luna Beauty Studio. Všetky práva vyhradené.</p>
       <a href="#top">Späť hore</a>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>
