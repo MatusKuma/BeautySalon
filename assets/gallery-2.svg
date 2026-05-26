@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" fill="none">
+  <defs>
+    <linearGradient id="g" x1="40" y1="40" x2="600" y2="720"><stop stop-color="#DB2777"/><stop offset="1" stop-color="#FDA4AF"/></linearGradient>
+    <filter id="s" x="0" y="0" width="640" height="760"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#581C49" flood-opacity="0.13"/></filter>
+  </defs>
+  <rect width="640" height="760" rx="44" fill="#FFF8FB"/>
+  <rect x="56" y="56" width="528" height="648" rx="42" fill="url(#g)" filter="url(#s)"/>
+  <circle cx="492" cy="176" r="86" fill="white" opacity="0.22"/>
+  <circle cx="154" cy="584" r="112" fill="white" opacity="0.18"/>
+  <path d="M154 474C244 238 396 206 500 174C454 404 306 504 154 474Z" fill="white" opacity="0.72"/>
+  <path d="M154 474C290 438 398 324 500 174" stroke="white" stroke-opacity="0.75" stroke-width="12" stroke-linecap="round"/>
+  <text x="72" y="686" fill="white" font-family="Arial, sans-serif" font-size="34" font-weight="800">Kozmetika</text>
+</svg>
